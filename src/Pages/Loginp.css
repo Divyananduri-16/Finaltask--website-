@@ -1,0 +1,114 @@
+/* .login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 950px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Left Panel */
+
+/*.left-panel {
+  width: 40%;
+  background: linear-gradient(to bottom, #e8d8ff, #f7f1ff);
+  padding: 40px;
+  color: #4b0082;
+}
+
+.left-panel h2 {
+  margin-bottom: 15px;
+}
+
+.left-panel p {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.left-panel img {
+  width: 100%;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+
+/* Right Panel */
+
+/* .right-panel {
+  width: 60%;
+  padding: 50px;
+}
+
+.right-panel h1 {
+  margin-bottom: 10px;
+}
+
+.sub-text {
+  color: gray;
+  margin-bottom: 30px;
+} */
+
+/* Remember Row */
+
+/* .remember-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.checkbox-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.forgot-text {
+  color: #7b2ff7;
+  cursor: pointer;
+  font-size: 14px;
+} */
+
+/* Divider */
+
+/* .divider {
+  text-align: center;
+  margin: 25px 0;
+  color: gray;
+  font-size: 14px;
+} */
+
+/* Social Buttons */
+
+/* .social-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-btn {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+} */
+
+/* Bottom Text */
+
+/* .bottom-text {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.bottom-text span {
+  color: #7b2ff7;
+  font-weight: 600;
+} */ 

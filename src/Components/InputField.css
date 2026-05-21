@@ -1,0 +1,41 @@
+.input-group{
+  margin-bottom:16px;
+  display:flex;
+  flex-direction:column;
+}
+
+.input-group label{
+  margin-bottom:6px;
+  font-size:14px;
+  font-weight:500;
+  color:#374151;
+}
+
+
+.input-group input{
+  width:100%;
+  padding:12px;
+  border:1px solid #dcdcdc;
+  border-radius:8px;
+  outline:none;
+  font-size:14px;
+  transition:0.2s;
+}
+
+
+.input-group input:focus{
+  border-color:#7b2ff7;
+  box-shadow:0 0 0 2px rgba(123,47,247,0.1);
+}
+
+
+.input-error{
+  border-color:#ef4444 !important;
+}
+
+
+.error-text{
+  color:#ef4444;
+  font-size:12px;
+  margin-top:4px;
+}
